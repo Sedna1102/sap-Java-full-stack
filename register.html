@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <link href="styles.css/style1.css" rel="stylesheet">
+        <title> Student Registration</title>
+    </head>
+    <body>
+        <!-- Page Heading-->
+         <h1> Student Registration</h1>
+        <form action="/submit_application.js" method="post" enctype="multipart/form-data">
+
+            <!-- Navigation Links-->
+             <nav>
+             <a href="index.html"> Home</a>
+             <a href="jobs.html">Jobs</a>
+             <hr />
+             </nav>
+
+            <!--personal information-->
+            <fieldset>
+                <legend>
+                    <strong> Personal information</strong>
+                </legend>
+
+                <label for="fname"> First Name: </label> <br>
+                <input type="text" id="fname"name="fname"required > <br> <br>
+
+                <label for="lname">Last Name:</label> <br>
+                <input type="text" id="lname" name="lname" required> <br><br>
+
+                <label for="pwd"> Create Password:</label> <br>
+                <input type="password" id="pwd" name="pwd" required> <br><br>
+
+                <label for="gender"> Gender:</label> <br>
+                <input type="radio" id="male" name="gender" value="male">male
+                <input type="radio" id="female" name="gender" value="female">female
+                <input type="radio" id="others" name="gender" value="others">others <br><br>
+
+                <label for="bday"> date of Birth:</label><br>
+                <input type="date"id="bday" name="bday" required> <br><br>
+
+                <label for="bmonth"> Birth Month:</label><br>
+                <input type="month" id="bmonth"name="bmonth"> <br><br>
+
+                <label for="bweek"> week of Birth:</label> <br>
+                <input type="week"id="bweek" name="bweek"> <br><br>
+
+                <label for="btime"> Birth Time:</label> <br>
+                <input type="time" id="btime" name="btime"> <br> <br>
+
+                <label  for="photo">Upload Photograph:</label><br>
+                <input type="file" id="photo"name="photo" accept="image/*"> <br>
+            </fieldset> 
+            <br>
+
+            <!--contact details-->
+            <fieldset>
+                <legend> <strong> Contact Information</strong></legend>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email"name="email"required> <br><br>
+
+                <label for="phone">phone number:</label> <br>
+                <input type="tel" id="phone"name="phone" placeholder="+91-9876543012"> <br><br>
+
+                <label for="website">Personal Website(if any):</label><br>
+                <input type="url" id="website"name="website" placeholder="https://example.com"> <br><br>
+
+
+            </fieldset>
+            <br>
+
+            <!--Academic details-->
+            <fieldset>
+                <legend> <strong> Academic Information</strong></legend>
+
+                <label for="percentage">12 th Grade percentage:</label><br>
+                <input type="number" id="percentage" name="percentage" min="0" max="100" step="0.1"> %<br><br>
+
+                <label for="gpa">Preferred GPA Range:</label><br>
+                    <input type="range" id="gpa" name="gpa"min="0" max="10"><br><br>
+
+                    <label for="course">Preferred Course:</label><br>
+                    <input type="datetime-local" id="course" name="course"> <br><br>
+
+                    <!-- Course Preferences-->
+                     <fieldset>
+                        <legend> <strong> Prefered Courses</strong></legend>
+                        <select>
+                            <label> courses:</label> <br/>
+                            <option value="cs">Computer Science & Engineering</option>
+                            <option value="eng"> Electrical & Communications Engineering</option>
+                            <option value="mech"> Mechanical Engineering</option>
+                            <option value="civil"> Civil Engineering</option>
+                            <option value="eee">Electrical and Electronics Engineering</option>
+                            <option value="aero">Aeronautical Engineering</option>
+                            <option value="chem">Chemical Engineering</option>
+                            <option value="aids">Artifical Intelligence & Data science</option>
+                            <option value="aiml">Artificial Intelligence & Machine Learning</option>
+                            <option value="cys">Cyber Security</option>
+                            <option value="iot">Internet of Things</option>
+                            <option value="ui/ux">User Interface and user Design</option>
+                            <option value="java">Java full-stack</option>
+                            <option value="python">Python full-stack</option>
+                            <option value="mern">Mern-stack Development</option>
+                            <option value="bio">Biotechnology</option>
+                            <option value="it">Information Technology</option>
+                            <option value="arch">Architecture</option>
+                            <option value="math">Mathematics</option>
+                            <option value="phy">Physics</option>
+                            <option value="chem">Chemistry</option>
+                            <option value="bio">Biology</option>
+                            <option value="bus">Business Administration</option>
+                            <option value="econ">Economics</option>
+                            <option value="psy">Psychology</option>
+                        </select>
+
+            </fieldset>
+            <br>
+
+            <!-- peferences-->
+             <fieldset>
+                <legend> <strong> Preferences</strong></legend>
+                <label > Hostel required?</label> <br>
+                <input type="checkbox" name="hostel"value="Yes">Yes <br><br>
+
+                <label for="favcolor">Choose Favourite color(for ID Card design):</label><br>
+                <input type="color" id="favcolor"name="favcolor"><br><br>
+
+                <label for="search">Search Courses:</label><br>
+                <input type="search" id="search" name="search"><br><br>
+
+             </fieldset>
+             <br>
+             
+             <!--hidden field for form tracking-->
+             <input type="hidden" name="formID" value="UNI2025">
+
+             <!-- Resume Upload-->
+              <label>Upload Resume:</label> <br/>
+              <input type="file" name="resume" accept=".pdf,.doc,.docx"> <br><br>
+
+             <!--Terms and conditions-->
+             <input type="checkbox" />
+             I agree to all the terms and conditions. <br/> <br/>
+
+             <!--Action Buttons-->
+             <fieldset>
+                <legend> <strong>Form Actions</strong></legend>
+
+                <input type="submit"value="submit Application">
+                <input type="reset" value="Reset Form"> <br><br>
+                <p> Or submit using an image button:</p>
+                <input type="image" src="submit_icon.png" height="100" width="100" alt="Submit Application"> <br><br>
+                <p> Or try a plain button(with JS):</p>
+                <input type="button"value="preview form" onclick="alert('preview feature coming soon!')">
+             </fieldset>
+
+        </form>
+    </body>
+</html>
